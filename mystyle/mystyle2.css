@@ -1,0 +1,96 @@
+body{
+   height:100%;
+   font-family:calibri;
+   font-size:20px;
+   margin:0;
+}
+
+.container{
+   position:absolute;
+   max-width:600px;
+   max-height:1000px;
+   padding:30px;
+   background:rgba(255,255,255,0.8);<!-- 255 red ,255 green 255 blue with opacity of 80%-->
+   border-radius:8px;
+   box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+p strong{
+   font-weight:bold;
+   color:black;
+   font-size:16px;
+}
+
+p{
+   font-family:Arial,sans-serif;
+   font-size:13px;
+   color:#555555
+}
+
+input[type=email]{
+   width:105%;
+   padding:12px 20px;
+   margin:8px 0;
+   box-sizing:border-box;
+   border-radius:8px;
+   border:1px solid #ccc;
+}
+
+
+input[type=password]{
+  width:105%;
+  padding:12px 20px;
+  margin:8px 0;
+  box-sizing:border-box;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+
+input[type=checkbox]{
+  border-width:3px;
+}
+
+form label{
+  font-size:15px;
+  color:#555555;
+}
+
+label a{
+  text-decoration:none;
+  font-size:16px;
+  color:#4D83C7;
+  font-family:calibri:
+}
+.space{
+  margin-right:208px;
+}
+ a{
+  text-decoration:underline;
+  color:#4D83C7;
+}
+
+input[type=button]{
+  border-radius:25px;
+  background-color:black;
+  color:white;
+  font-size:16px;
+  padding:12px 28px;
+  width:50%;
+  text-align:center;
+}
+
+
+label input[type=button]{
+  border-radius:25px;
+  background-color:white;
+  color:black;
+  font-size:16px;
+  padding:12px 28px;
+  width:50%;
+  text-align:center;
+}
+
+
+
+

@@ -1,0 +1,14 @@
+.icon{
+margin-left:80px;
+margin-top:-65px;
+}
+input[type="submit"]{
+  border-radius:20px;
+  background-color:black;
+  color:white;
+  font-size:13px;
+  font-weight:bold;
+  height:35px;
+  width:15%;
+  text-align:center;
+}

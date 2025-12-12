@@ -1,0 +1,64 @@
+body {
+	background: url("../images/.jpg") fixed;
+	}
+
+h1 {
+	color: red;
+	font-family: fantasy;
+}
+
+.blueText {
+	color: blue;
+        text-decoration: underline;
+       	}
+
+p.blueText {
+	font-style: italic;
+}
+
+#greenText {
+	color: green;
+}
+
+#header {
+	text-align: center;
+	border: 10px dashed red;
+	width: 30%;
+	margin: auto;
+	transition: 1s;
+}
+
+#header:hover {
+	background-color: #6CBFC4;
+	font-size: 30px;
+	transition: 2s;
+}
+
+#content {
+	text-align: center;
+	width: 50%;
+        margin: auto;
+
+	}
+
+p label {
+	font-weight: bold;
+}
+
+a:link {
+	color: black;
+}
+
+a:visited {
+	color: orange;
+}
+
+a:active {
+	color: yellow;
+}
+
+a:hover {
+	color: white;
+	font-size: 50px;
+	transition: 1s;
+}

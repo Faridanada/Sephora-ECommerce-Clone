@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+function add(){
+var n1= parseFloat(document.calculator.n1.value);
+var n2= parseFloat(document.calculator.n2.value);
+var sum=n1+n2;
+document.getElementById("result").innerHTML=sum;
+}
+</script>
+</head>
+<body>
+<h1> Add Number </h1>
+<form name="calculator"> 
+<label> Number 1: </label>
+<input type="text" size="24" name="n1"><br>
+<label> Number 2: </label>
+<input type="text" size="24" name="n2"><br>
+<input type ="button" value="Add" onclick="add();">
+<label id="result">   </label>
+</form>
+</body>
+</html> 

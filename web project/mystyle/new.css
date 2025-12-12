@@ -1,0 +1,16 @@
+body{background-color:#005458;
+background:url("../images/miro.jpg");
+
+}   
+
+
+
+.redText{
+        color:red; font-family:calibri
+         }
+        #header{text-align:center;border:dotted; width: 500 px; margin:auto;}
+        #header:hover{ background-color:gray;}
+                  
+      a:link {color: red;}
+      a:visited{color: green;}
+      a:hover {color: blue;}
